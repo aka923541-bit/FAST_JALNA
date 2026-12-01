@@ -1,0 +1,6 @@
+{
+  "name": "Fast Jalna - Business Video Campaign",
+  "description": "Free AI-assisted promotional video campaign for local businesses in Jalna with secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

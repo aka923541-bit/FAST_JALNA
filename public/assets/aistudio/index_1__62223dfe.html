@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAST JALNA — Free Business Video Campaign</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0b1220;color:#f4f7fb}header{padding:30px 20px;text-align:center;background:linear-gradient(135deg,#101b33,#183a62)}main{max-width:760px;margin:28px auto;padding:22px}h1{margin:0;color:#fff}header p{color:#d6e5ff}form,.panel{background:#121e32;border:1px solid #293c59;border-radius:16px;padding:22px}label{display:block;margin:14px 0 6px;font-weight:bold}input,textarea{width:100%;padding:12px;border-radius:9px;border:1px solid #52647c;background:#0b1220;color:white}button{margin-top:20px;padding:14px 18px;border:0;border-radius:10px;background:#22c55e;color:#06120b;font-weight:bold;width:100%;font-size:16px}small{color:#b7c7db}.notice{margin-top:14px;padding:12px;border-radius:9px;background:#20314a}
+</style></head>
+<body><header><h1>FAST JALNA</h1><p>Free AI-assisted promotional video campaign for local businesses</p></header>
+<main><section class="panel"><h2>Apply for a promotional video</h2><p>Submit your business details for review. Submission and upload functionality must be connected to the configured backend.</p>
+<form id="applicationForm"><label>Business / Shop Name</label><input name="businessName" required><label>Owner Name</label><input name="ownerName" required><label>Phone Number</label><input name="phone" inputmode="tel" required><label>Business Address</label><textarea name="address" required></textarea><label>Describe your business</label><textarea name="description" required></textarea><label>Business Photos (multiple)</label><input name="photos" type="file" accept="image/*" multiple><button type="submit">Submit Application</button><div class="notice" id="message">Backend connection is not configured yet. This form is a starting point for AI Studio to complete.</div></form></section></main>
+<script>document.getElementById('applicationForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('message').textContent='This starter form is not connected. Connect and test Firebase (or another backend) before accepting applications.';});</script></body></html>
